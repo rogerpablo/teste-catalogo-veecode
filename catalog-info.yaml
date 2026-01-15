@@ -7,5 +7,4 @@ spec:
   targets:
     - ./apis/*.yaml
     - ./templates/templates.yaml
-    - ./environments/environments.yaml
     - ./components/components.yaml
